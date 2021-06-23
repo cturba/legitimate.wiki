@@ -1,0 +1,1 @@
+Genuine + consistent + reliable 0%margin fees until 2022 + 100% uptime target, located in the USA, relays are in Toronto Frankfurt and Singapore
